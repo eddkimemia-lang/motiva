@@ -1,0 +1,21 @@
+node_modules
+.next
+out
+dist
+.env
+.env*.local
+.vercel
+*.log
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+
+.vercel
+.env*
+
+# cPanel PHP deployment (not part of the Vercel app)
+cpanel/
+tailwind.cpanel.config.js
+
+# Scratch files
+tmpcheck/
